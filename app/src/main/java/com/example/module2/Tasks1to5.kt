@@ -62,11 +62,14 @@ fun HelloNullPreview() {
 )
 @Composable
 fun HelloPreview() {
-    Hello(
-        name = "Хусрав",
-        modifier = Modifier.padding(top = 36.dp, start = 16.dp)
-    )
+    Box(
+        modifier = Modifier.fillMaxSize(),
+        contentAlignment = Alignment.Center
+    ) {
+        Hello(name = "Хусрав")
+    }
 }
+
 
 /* ЗАДАНИЕ 3 */
 // Строка jetpack_description должна быть в res/values/strings.xml
