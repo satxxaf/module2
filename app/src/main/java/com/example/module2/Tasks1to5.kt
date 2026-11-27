@@ -72,7 +72,6 @@ fun HelloPreview() {
 
 
 /* ЗАДАНИЕ 3 */
-// Строка jetpack_description должна быть в res/values/strings.xml
 
 // Вариант 1: зелёный, 16sp, курсив, по центру
 @Composable
