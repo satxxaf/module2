@@ -72,7 +72,6 @@ fun HelloPreview() {
 
 
 /* ЗАДАНИЕ 3 */
-
 // Вариант 1: зелёный, 16sp, курсив, по центру
 @Composable
 fun TextVariant1() {
@@ -167,7 +166,7 @@ fun InitialsContainer() {
                 .background(Color(0xFFFF5722)),
             contentAlignment = Alignment.Center
         ) {
-            Text("АБ")
+            Text("АХ")
         }
     }
 }

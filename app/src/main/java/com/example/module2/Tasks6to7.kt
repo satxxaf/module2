@@ -20,7 +20,6 @@ import androidx.compose.ui.unit.dp
 
 /* ЗАДАНИЕ 6 */
 // Нужен файл res/drawable/circle.xml
-
 // 1. Круг исходного размера в правом верхнем углу, чёрный фон 240x120
 @Composable
 fun CircleTopEnd() {
